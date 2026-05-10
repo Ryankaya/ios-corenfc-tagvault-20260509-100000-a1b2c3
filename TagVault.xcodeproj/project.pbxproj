@@ -1,0 +1,410 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		160E6469D3EB93AD37CDDF10 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 60A3A06731B0FB78A258D3E7 /* Assets.xcassets */; };
+		19BCB6D19BB673EACABC72CF /* TagVaultApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2A62C5F8E68241F0A5B4950 /* TagVaultApp.swift */; };
+		31E465BE71D5EB830ADB2710 /* CollectionViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3889D15BBA621BE9AF221A6D /* CollectionViewModel.swift */; };
+		51A2C64AAAA12BE52E9A2469 /* CollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1C658EFD317E59757F7E270A /* CollectionView.swift */; };
+		57F4B9B1BF546DFB15CF902A /* NFCTagScan.swift in Sources */ = {isa = PBXBuildFile; fileRef = E71DA8F5AD4958C9BA0165FE /* NFCTagScan.swift */; };
+		584E964E0A7DDBE480518911 /* ScanRippleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CCF8219E07DD94BD481B29A /* ScanRippleView.swift */; };
+		6756920981ADF20CCE60C335 /* ScanView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7D4D0A5FE77B891E457382A /* ScanView.swift */; };
+		6D55A06ADADA0D7A2C483E86 /* NFCTagRecord.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0167A3A204665B5116D71596 /* NFCTagRecord.swift */; };
+		964414762385920992AFAE40 /* WriteViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E858B6ED71A717ACBA7C082C /* WriteViewModel.swift */; };
+		9B8C0EF217505F44DA7EEA48 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 49C6C76D1272440B1B9933A2 /* ContentView.swift */; };
+		B68DD7E128D2B70CD905A037 /* TagDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8387B5093829D9C74D72AED /* TagDetailView.swift */; };
+		BB4AE946CF8FB405F0D89307 /* NFCTagType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 820B718A1FC494533370695B /* NFCTagType.swift */; };
+		C8C27E752161F0D13FE14436 /* WriteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5249EDA91772BFA81B48CAD /* WriteView.swift */; };
+		D8287751FA50467DA744B112 /* WriteTemplate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79A06DCC345310457C5DBE1D /* WriteTemplate.swift */; };
+		FA5D8E546F9C7E7176D622D5 /* ScanViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E43D4BBA645A6AB8C038079E /* ScanViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0167A3A204665B5116D71596 /* NFCTagRecord.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFCTagRecord.swift; sourceTree = "<group>"; };
+		0CCF8219E07DD94BD481B29A /* ScanRippleView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanRippleView.swift; sourceTree = "<group>"; };
+		1C658EFD317E59757F7E270A /* CollectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionView.swift; sourceTree = "<group>"; };
+		2EE369B3B818A0E0C4D37441 /* TagVault.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TagVault.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3889D15BBA621BE9AF221A6D /* CollectionViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionViewModel.swift; sourceTree = "<group>"; };
+		49C6C76D1272440B1B9933A2 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		60A3A06731B0FB78A258D3E7 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		79A06DCC345310457C5DBE1D /* WriteTemplate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WriteTemplate.swift; sourceTree = "<group>"; };
+		820B718A1FC494533370695B /* NFCTagType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFCTagType.swift; sourceTree = "<group>"; };
+		84E70F3419B881326D3363E1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		A7D4D0A5FE77B891E457382A /* ScanView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanView.swift; sourceTree = "<group>"; };
+		C2A62C5F8E68241F0A5B4950 /* TagVaultApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagVaultApp.swift; sourceTree = "<group>"; };
+		D8387B5093829D9C74D72AED /* TagDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TagDetailView.swift; sourceTree = "<group>"; };
+		E43D4BBA645A6AB8C038079E /* ScanViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanViewModel.swift; sourceTree = "<group>"; };
+		E498CEDD263912F4665A2248 /* TagVault.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TagVault.entitlements; sourceTree = "<group>"; };
+		E5249EDA91772BFA81B48CAD /* WriteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WriteView.swift; sourceTree = "<group>"; };
+		E71DA8F5AD4958C9BA0165FE /* NFCTagScan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFCTagScan.swift; sourceTree = "<group>"; };
+		E858B6ED71A717ACBA7C082C /* WriteViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WriteViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2EE93F06F8557471469E5BAA /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				0167A3A204665B5116D71596 /* NFCTagRecord.swift */,
+				E71DA8F5AD4958C9BA0165FE /* NFCTagScan.swift */,
+				820B718A1FC494533370695B /* NFCTagType.swift */,
+				79A06DCC345310457C5DBE1D /* WriteTemplate.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		311FB4B49240EBB386E755A4 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				49C6C76D1272440B1B9933A2 /* ContentView.swift */,
+				C4EDFFD4D23AAF297AA19AEE /* Collection */,
+				9B9E81279D0047CA3A18F9BF /* Scan */,
+				8EA05EE1A843A45D462E2668 /* Write */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		8EA05EE1A843A45D462E2668 /* Write */ = {
+			isa = PBXGroup;
+			children = (
+				E5249EDA91772BFA81B48CAD /* WriteView.swift */,
+			);
+			path = Write;
+			sourceTree = "<group>";
+		};
+		8FEB27ADD05738F9B433989A /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				3889D15BBA621BE9AF221A6D /* CollectionViewModel.swift */,
+				E43D4BBA645A6AB8C038079E /* ScanViewModel.swift */,
+				E858B6ED71A717ACBA7C082C /* WriteViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		9B9E81279D0047CA3A18F9BF /* Scan */ = {
+			isa = PBXGroup;
+			children = (
+				0CCF8219E07DD94BD481B29A /* ScanRippleView.swift */,
+				A7D4D0A5FE77B891E457382A /* ScanView.swift */,
+			);
+			path = Scan;
+			sourceTree = "<group>";
+		};
+		9D7A1E76D507E6F25AF28011 /* TagVault */ = {
+			isa = PBXGroup;
+			children = (
+				60A3A06731B0FB78A258D3E7 /* Assets.xcassets */,
+				84E70F3419B881326D3363E1 /* Info.plist */,
+				E498CEDD263912F4665A2248 /* TagVault.entitlements */,
+				C2A62C5F8E68241F0A5B4950 /* TagVaultApp.swift */,
+				2EE93F06F8557471469E5BAA /* Models */,
+				8FEB27ADD05738F9B433989A /* ViewModels */,
+				311FB4B49240EBB386E755A4 /* Views */,
+			);
+			path = TagVault;
+			sourceTree = "<group>";
+		};
+		C4EDFFD4D23AAF297AA19AEE /* Collection */ = {
+			isa = PBXGroup;
+			children = (
+				1C658EFD317E59757F7E270A /* CollectionView.swift */,
+				D8387B5093829D9C74D72AED /* TagDetailView.swift */,
+			);
+			path = Collection;
+			sourceTree = "<group>";
+		};
+		F5FDD1704B68549C8DA186FC /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				2EE369B3B818A0E0C4D37441 /* TagVault.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FE7F55AE2B5E9E70A076884E = {
+			isa = PBXGroup;
+			children = (
+				9D7A1E76D507E6F25AF28011 /* TagVault */,
+				F5FDD1704B68549C8DA186FC /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1D80ABAC21B79F07596BC5FD /* TagVault */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B8EABCE14C79BA04EE390BF5 /* Build configuration list for PBXNativeTarget "TagVault" */;
+			buildPhases = (
+				C4D8C1A1AA4486C82AC2192B /* Sources */,
+				70C12E611E6C64953B8D4A49 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TagVault;
+			packageProductDependencies = (
+			);
+			productName = TagVault;
+			productReference = 2EE369B3B818A0E0C4D37441 /* TagVault.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		ED3165148B1F8BB69BE9F15B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					1D80ABAC21B79F07596BC5FD = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = F4F0CA6255BB1B4BEAB4AADB /* Build configuration list for PBXProject "TagVault" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = FE7F55AE2B5E9E70A076884E;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1D80ABAC21B79F07596BC5FD /* TagVault */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		70C12E611E6C64953B8D4A49 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				160E6469D3EB93AD37CDDF10 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C4D8C1A1AA4486C82AC2192B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				51A2C64AAAA12BE52E9A2469 /* CollectionView.swift in Sources */,
+				31E465BE71D5EB830ADB2710 /* CollectionViewModel.swift in Sources */,
+				9B8C0EF217505F44DA7EEA48 /* ContentView.swift in Sources */,
+				6D55A06ADADA0D7A2C483E86 /* NFCTagRecord.swift in Sources */,
+				57F4B9B1BF546DFB15CF902A /* NFCTagScan.swift in Sources */,
+				BB4AE946CF8FB405F0D89307 /* NFCTagType.swift in Sources */,
+				584E964E0A7DDBE480518911 /* ScanRippleView.swift in Sources */,
+				6756920981ADF20CCE60C335 /* ScanView.swift in Sources */,
+				FA5D8E546F9C7E7176D622D5 /* ScanViewModel.swift in Sources */,
+				B68DD7E128D2B70CD905A037 /* TagDetailView.swift in Sources */,
+				19BCB6D19BB673EACABC72CF /* TagVaultApp.swift in Sources */,
+				D8287751FA50467DA744B112 /* WriteTemplate.swift in Sources */,
+				C8C27E752161F0D13FE14436 /* WriteView.swift in Sources */,
+				964414762385920992AFAE40 /* WriteViewModel.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2B4A23C0829033DCF05C8EC3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TagVault/TagVault.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = TagVault/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.tagvault;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		579BBDA0785B897811015E9B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		ADB49252A0586F2FB201CC24 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		C2AE3FE65E3BB993B5C10D86 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = TagVault/TagVault.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				INFOPLIST_FILE = TagVault/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.ryankaya.tagvault;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B8EABCE14C79BA04EE390BF5 /* Build configuration list for PBXNativeTarget "TagVault" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C2AE3FE65E3BB993B5C10D86 /* Debug */,
+				2B4A23C0829033DCF05C8EC3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F4F0CA6255BB1B4BEAB4AADB /* Build configuration list for PBXProject "TagVault" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ADB49252A0586F2FB201CC24 /* Debug */,
+				579BBDA0785B897811015E9B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = ED3165148B1F8BB69BE9F15B /* Project object */;
+}
